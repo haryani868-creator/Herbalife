@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Lilita One,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,9,6,5,80,80,0,1
+Style: Cap,Poppins Black,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,9,6,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Title,,0,0,0,,{\pos(540,1290)\frz2\fscx70\fscy70\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\fad(0,150)}APA SAYA MAKAN\NUNTUK {\c&H0000E6FF}KENYANG LAMA?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.30,0:00:05.20,Cap,,0,0,0,,{\pos(540,1290)\fscx70\fscy70\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\fad(0,100)}{\c&H0000E6FF}Protein{\c&H00FFFFFF&} dulu
+Dialogue: 0,0:00:05.70,0:00:07.60,Cap,,0,0,0,,{\pos(540,1290)\fscx70\fscy70\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\fad(0,100)}{\c&H0000E6FF}Daging{\c&H00FFFFFF&} tanpa\Nlemak
+Dialogue: 0,0:00:08.30,0:00:10.20,Cap,,0,0,0,,{\pos(540,1290)\fscx70\fscy70\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\fad(0,100)}{\c&H0000E6FF}Sayur{\c&H00FFFFFF&} penuh\Npinggan
+Dialogue: 0,0:00:10.90,0:00:12.80,Cap,,0,0,0,,{\pos(540,1290)\fscx70\fscy70\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\fad(0,100)}Makan {\c&H0000E6FF}perlahan{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.30,0:00:15.30,Cap,,0,0,0,,{\pos(540,1290)\fscx70\fscy70\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\fad(0,100)}Rahsia\N{\c&H0000E6FF}kenyang{\c&H00FFFFFF&} lama
+Dialogue: 1,0:00:15.60,0:00:18.75,Title,,0,0,0,,{\pos(540,1290)\fs84\frz-2\fscx70\fscy70\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}NAK TURUN BERAT\NTANPA BERLAPAR?\NDM ATAU KOMEN {\c&H0000E6FF}NAK{\c&H00FFFFFF&}
